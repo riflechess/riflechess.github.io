@@ -3,10 +3,10 @@ title: Heritage Preservation Commission Meeting
 date: 
 ---
 #### Meeting Info
-- **Meeting Type:** Heritage Preservation Commission Meeting
-- **Purpose:** Public meeting regarding the preservation of heritage sites and landmarks in the City of Saint Paul.
-- **Context:** Live and recorded public session.
+**Type:** Heritage Preservation Commission Meeting
+**Purpose:** Review of heritage preservation for the City of Saint Paul
+**Context:** Publicly recorded and live-streamed meeting
 
 #### Summary
-No specific details, decisions, budget allocations, or points of contention were provided in the text for summary.
+The meeting is focused on the preservation of the city's historical heritage. No specific budget allocations, policy changes, or public safety concerns were noted in the provided information.
 
