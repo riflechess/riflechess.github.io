@@ -4,9 +4,9 @@ date:
 ---
 #### Meeting Info
 **Type:** Transportation Committee
-**Purpose:** Live and Recorded Public meetings for the City of Saint Paul
-**Context:** General Committee Information
+**Purpose:** Public meeting regarding transportation for the City of Saint Paul
+**Date/Time:** Not specified (Live and Recorded series)
 
 #### Summary
-No specific meeting details, budget allocations, or public safety issues were included in the provided text. This entry serves as a general notification for the Transportation Committee's public meetings.
+No specific meeting transcript or discussion notes were provided. To provide a helpful summary for the neighborhood, please include the text or notes from a specific meeting, and I will highlight key decisions regarding budgets, safety, and local infrastructure.
 
