@@ -3,10 +3,10 @@ title: Site Plan Review Committee Meeting - Canceled
 date: 
 ---
 #### Meeting Info
-**Type:** Site Plan Review Committee Meeting
-**Status:** Canceled
-**Organization:** City of Saint Paul
+- **Type:** Site Plan Review Committee Meeting
+- **Purpose:** Review of proposed site plans for the City of Saint Paul
+- **Status:** Canceled
 
 #### Summary
-The Site Plan Review Committee Meeting was canceled. As no meeting took place, there are no updates regarding site plans, budget allocations, or public safety issues to report for this period.
+The Site Plan Review Committee meeting was canceled. Consequently, no site plans were reviewed, and no decisions regarding land use, business developments, or public safety were discussed.
 
