@@ -3,10 +3,10 @@ title: Site Plan Review Committee Meeting
 date: 
 ---
 #### Meeting Info
-- **Type:** Site Plan Review Committee Meeting
-- **Purpose:** Review of site plans for development within the City of Saint Paul.
-- **Context:** This was a public meeting, recorded and available for public viewing.
+**Type:** Site Plan Review Committee Meeting
+**Purpose:** Review of site plans for the City of Saint Paul
+**Context:** Public meeting (Live and Recorded)
 
 #### Summary
-No specific project details, budget allocations, safety concerns, or community disputes were included in the provided text. Please provide the meeting transcript or notes if you would like a summary of the specific developments discussed and any points of contention.
+The meeting was held for the Site Plan Review Committee to review development plans for the city. No specific project details, budget allocations, or points of contention were provided in the text, so there are no specific updates regarding local business impacts or public safety issues to report at this time.
 
