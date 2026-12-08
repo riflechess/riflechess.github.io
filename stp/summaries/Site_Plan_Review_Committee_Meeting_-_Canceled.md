@@ -8,5 +8,5 @@ date:
 **Location:** City of Saint Paul
 
 #### Summary
-The Site Plan Review Committee meeting has been canceled. No discussions took place, and no decisions were made regarding land use, budgets, or public safety.
+The Site Plan Review Committee meeting was canceled. No discussions, votes, or decisions were made, and there are no updates regarding business, budget, or public safety for this period.
 
