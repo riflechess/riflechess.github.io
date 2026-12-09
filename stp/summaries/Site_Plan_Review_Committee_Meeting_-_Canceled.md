@@ -3,10 +3,10 @@ title: Site Plan Review Committee Meeting - Canceled
 date: 
 ---
 #### Meeting Info
-**Type:** Site Plan Review Committee Meeting
-**Purpose:** Review of site plans and development proposals.
-**Status:** Canceled
+- **Meeting Type:** Site Plan Review Committee
+- **Purpose:** Review of proposed site plans and developments
+- **Status:** Canceled
 
 #### Summary
-The Site Plan Review Committee meeting was canceled. Because the meeting did not take place, no site plans were reviewed, no budget allocations were discussed, and no votes were taken.
+The Site Plan Review Committee meeting was canceled. As no meeting took place, there are no updates regarding land use, business developments, or public safety considerations to report for this session.
 
